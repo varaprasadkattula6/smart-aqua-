@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Aqua</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-blue-50 text-gray-800">
+  <nav class="bg-blue-600 text-white p-4 flex justify-between items-center">
+    <div class="font-bold text-xl">Smart Aqua</div>
+    <ul class="flex space-x-6">
+      <li><a href="index.html" class="hover:text-gray-200">Home</a></li>
+      <li><a href="market.html" class="hover:text-gray-200">Market</a></li>
+      <li><a href="weather.html" class="hover:text-gray-200">Weather</a></li>
+      <li><a href="knowledge.html" class="hover:text-gray-200">Knowledge</a></li>
+      <li><a href="contact.html" class="hover:text-gray-200">Contact</a></li>
+    </ul>
+  </nav>
+<section class="py-16 container mx-auto max-w-lg">
+  <h1 class="text-4xl font-bold mb-8 text-center">Contact Us</h1>
+  <form class="bg-white p-8 rounded-xl shadow-lg max-w-lg mx-auto space-y-4" onsubmit="handleContact(event)">
+    <input id="name" type="text" placeholder="Name" class="w-full border p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
+    <input id="email" type="email" placeholder="Email" class="w-full border p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
+    <textarea id="message" placeholder="Message" class="w-full border p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea>
+    <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">Send</button>
+  </form>
+  <div id="contactMsg" class="max-w-lg mx-auto mt-4 text-center"></div>
+</section>
+  <footer class="bg-blue-800 text-white text-center py-6 mt-10">
+    <p>© 2025 Smart Aqua | Designed by Varaprasad Kattula</p>
+    <div class="flex justify-center mt-4 space-x-6">
+      <a href="#" class="hover:text-blue-300">Facebook</a>
+      <a href="#" class="hover:text-blue-300">Twitter</a>
+      <a href="#" class="hover:text-blue-300">Instagram</a>
+    </div>
+  </footer>
+  <button id="backToTop" aria-label="Back to top" class="hidden">↑</button>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

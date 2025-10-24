@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Aqua</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-blue-50 text-gray-800">
+  <nav class="bg-blue-600 text-white p-4 flex justify-between items-center">
+    <div class="font-bold text-xl">Smart Aqua</div>
+    <ul class="flex space-x-6">
+      <li><a href="index.html" class="hover:text-gray-200">Home</a></li>
+      <li><a href="market.html" class="hover:text-gray-200">Market</a></li>
+      <li><a href="weather.html" class="hover:text-gray-200">Weather</a></li>
+      <li><a href="knowledge.html" class="hover:text-gray-200">Knowledge</a></li>
+      <li><a href="contact.html" class="hover:text-gray-200">Contact</a></li>
+    </ul>
+  </nav>
+<section class="relative bg-blue-100 h-screen flex items-center justify-center">
+  <img src="https://images.unsplash.com/photo-1560807707-8cc77767d783?auto=format&fit=crop&w=1350&q=80" alt="Fish Farm" class="absolute inset-0 w-full h-full object-cover opacity-30">
+  <div class="text-center z-10 px-6">
+    <h1 class="text-6xl font-bold text-blue-900 mb-6 animate-fadeIn">Welcome to Smart Aqua</h1>
+    <p class="text-2xl mb-8 animate-fadeIn delay-200">Manage your aquaculture farm smartly — market trends, weather updates, tips, and more!</p>
+    <a href="market.html" class="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition transform hover:scale-105 animate-fadeIn delay-400">Explore Market</a>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="py-16 container mx-auto grid md:grid-cols-4 gap-8 text-center">
+  <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition transform hover:scale-105">
+    <img src="https://img.icons8.com/ios-filled/100/000000/price-tag.png" class="w-16 h-16 mx-auto mb-4" alt="Market">
+    <h2 class="font-bold text-xl mb-2">Market Trends</h2>
+    <p>View live market prices for fish and shrimp to get the best value.</p>
+  </div>
+  <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition transform hover:scale-105">
+    <img src="https://img.icons8.com/ios-filled/100/000000/weather.png" class="w-16 h-16 mx-auto mb-4" alt="Weather">
+    <h2 class="font-bold text-xl mb-2">Weather Updates</h2>
+    <p>Get real-time weather updates for your farming location.</p>
+  </div>
+  <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition transform hover:scale-105">
+    <img src="https://img.icons8.com/ios-filled/100/000000/book.png" class="w-16 h-16 mx-auto mb-4" alt="Knowledge">
+    <h2 class="font-bold text-xl mb-2">Knowledge Center</h2>
+    <p>Learn tips and best practices for better aquaculture management.</p>
+  </div>
+  <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition transform hover:scale-105">
+    <img src="https://img.icons8.com/ios-filled/100/000000/contacts.png" class="w-16 h-16 mx-auto mb-4" alt="Contact">
+    <h2 class="font-bold text-xl mb-2">Contact</h2>
+    <p>Get in touch with experts or send your feedback easily.</p>
+  </div>
+</section>
+  <footer class="bg-blue-800 text-white text-center py-6 mt-10">
+    <p>© 2025 Smart Aqua | Designed by Varaprasad Kattula</p>
+    <div class="flex justify-center mt-4 space-x-6">
+      <a href="#" class="hover:text-blue-300">Facebook</a>
+      <a href="#" class="hover:text-blue-300">Twitter</a>
+      <a href="#" class="hover:text-blue-300">Instagram</a>
+    </div>
+  </footer>
+  <button id="backToTop" aria-label="Back to top" class="hidden">↑</button>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
